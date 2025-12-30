@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-MARG960622MGRRMR00
+MARG960622MGRRMR00
